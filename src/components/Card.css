@@ -1,0 +1,44 @@
+.card {
+  border: 1px sollid #e0c4c4;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 450px;
+  margin: 30px auto;
+  box-shadow: 0 4 12px rgba(0, 0, 0, 0.1);
+  background-color:#fff;
+}
+.card form{
+  display: flex;
+  flex-direction: column;
+}
+.card form div{
+  margin-bottom: 15px;
+}
+.card label{
+  font-weight:bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.card input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+.card button{
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: Bold;
+  border:none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+card button:hover{
+  background-color: #0056b3;
+}
