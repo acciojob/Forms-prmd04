@@ -13,7 +13,7 @@ export const FormRef = () => {
 
     const fullName = fullnameref.current.value;
     const email = emailref.current.value;
-    const password = passwodconfirmref.current.value;
+    const password =  passwordref.current.value;
     const confirmPassword = passwodconfirmref.current.value;
 
     console.log({fullName,email,password,confirmPassword} );

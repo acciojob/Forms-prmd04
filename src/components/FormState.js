@@ -6,7 +6,7 @@ export const FormState = () => {
   const [name,setName] = useState("");
   const [email,setEmail] = useState('');
   const [password,setPassword] = useState('');
-  const [confirmPassword,setConfimPassword] = useState("");
+  const [confirmPassword,setConfirmPassword] = useState("");
 
   const handleSubmit =(e)=>{
     e.preventDefault();
@@ -16,7 +16,7 @@ export const FormState = () => {
     setName('');
     setEmail('');
     setPassword('');
-    setConfimPassword('');
+    setConfirmPassword('');
   }
 
 
@@ -58,7 +58,7 @@ export const FormState = () => {
               placeholder="Type Password again"
               id="password_confirmation"
               value={confirmPassword}
-              onChange={(e)=>setConfimPassword(e.target.value)}
+              onChange={(e)=>setConfirmPassword(e.target.value)}
             />
           </div>
 
